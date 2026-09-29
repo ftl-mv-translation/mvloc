@@ -30,7 +30,7 @@ from google.genai import types
 
 
 # ---- Configuration ----
-current_model = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
+current_model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 API_KEY = os.environ.get("GEMINI_API_KEY", None)  # Recommended to set via environment variable
 BATCH_SIZE = 600          # Initial batch size
 RETRIES_START_DECREASE_BATCH_SIZE = 1  # After this many retries, start decreasing batch size to try to succeed faster
@@ -44,6 +44,10 @@ input_token_limit = None
 output_token_limit = None
 
 MODEL_IDS = {
+    "gemini-3.8-flash": 18,
+    "gemini-3.7-flash": 17,
+    "gemini-3.6-flash": 16,
+    "gemini-3.5-flash-lite": 15,
     "gemini-3.5-flash": 14,
     "gemini-3.1-pro-preview": 13,
     "gemini-3.1-flash-lite": 12,

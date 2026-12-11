@@ -1103,7 +1103,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Hullbuster</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Démolisseur de coque</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Démolition de coque</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Neural</term></tig></langSet>
@@ -3438,11 +3438,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Currently configuring Chaotic Modular Missile Charger.</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Configuration actuelle du lance-missiles modulaire chaotique.</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Configuration actuelle du Chargeur de missiles modulaire chaotique.</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Configure your Chaotic Modular Missile Charger</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Configurer votre lance-missiles modulaire chaotique</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Configurer votre Chargeur de missiles modulaire chaotique</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>No weapon has ever sparked a larger ethical controversy, but if it works it works.</term></tig></langSet>
@@ -3450,7 +3450,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Modular Missile Charger</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>lance-missiles modulaire</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Chargeur de missiles modulaire</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>guardian</term></tig></langSet>
@@ -3490,7 +3490,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Produced by Hektar Industries(TM), this is the base for a Modular Missile Charger. It supports 1 attribute module and 1 status module.</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Produit par Hektar Industries(TM), ceci est la base d'un lance-missiles modulaire. Il prend en charge 1 module d'attribut et 1 module de statut.</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Produit par Hektar Industries(TM), ceci est la base d'un Chargeur de missiles modulaire. Il prend en charge 1 module d'attribut et 1 module de statut.</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Incompatible with the pierce module.</term></tig></langSet>
@@ -5626,6 +5626,30 @@
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Scrapper lab</term></tig></langSet>
                 <langSet xml:lang="fr"><tig><term>Laboratoire du ferrailleur</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Oxygen-Bomb</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Bombe à Oxygène</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Nevermind.</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Laisser tomber.</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Gamma Ray Burst</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Sursaut Gamma</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>FROZEN CRYSTAL</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>CRISTALIEN GELÉE</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>DECKHANDS</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>ÉQUIPAGE</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Cabal Rooms</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Salles Cabal</term></tig></langSet>
             </termEntry>
         </body>
     </text>
